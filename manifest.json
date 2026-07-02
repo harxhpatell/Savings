@@ -1,0 +1,14 @@
+{
+  "name": "Savings Passbook — HDFC to SBI",
+  "short_name": "Passbook",
+  "description": "Track your daily spending limit and move the leftover to savings.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#060911",
+  "theme_color": "#060911",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
